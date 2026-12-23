@@ -1,0 +1,16 @@
+{
+	"name": "DF-Project-Adithya",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "39773101-9093-409f-8ff4-17f062922641",
+		"tenantId": "09386051-39a6-4b0f-bde7-fffcd419fdcc"
+	}
+}
